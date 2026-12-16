@@ -1,76 +1,186 @@
-<div align="center">
-  <img src="https://cdn-icons-png.flaticon.com/512/3514/3514491.png" alt="ShopNest Logo" width="80" />
-  <h1>ShopNest - Full-Stack MERN E-Commerce App</h1>
-  <p>A professionally engineered, full-stack E-commerce platform built strictly using modern standard React (CRA) on the frontend and Express/MongoDB on the backend.</p>
-</div>
+🛍️ ShopNest – Full Stack E-Commerce Platform
+
+A modern, responsive, and feature-rich e-commerce web application built using the MERN Stack (MongoDB, Express.js, React.js, and Node.js).
+
+ShopNest provides a seamless online shopping experience with user authentication, product browsing, shopping cart management, order processing, and a dedicated admin dashboard.
 
 ---
 
-## 🛠 Tech Stack Details
+🚀 Features
 
-- **Frontend:** Pure React.js (`react-scripts`), Redux Toolkit (for Cart state management), AuthContext API (for JWT user sessions).
-- **Backend:** Node.js, Express.js architecture mapped with middleware-based routing.
-- **Database:** MongoDB (via Mongoose schemas).
-- **Features:** Unified Admin Dashboard, Direct Cloudinary Content Maps, Personal User Profiles matching mapped Order Histories.
-- **Payments:** Razorpay fully implemented (utilize your test metrics or placeholder).
-- **Cloud Storage:** Cloudinary integration for Product image uploading securely via Multer.
+👤 User Features
+
+- User registration and secure login.
+- JWT-based authentication.
+- Browse and explore products.
+- Add and remove products from cart.
+- Manage shopping cart.
+- Place orders and view order history.
+- User profile management.
+
+🔐 Admin Features
+
+- Dedicated admin dashboard.
+- Manage products.
+- View and manage users.
+- Monitor orders.
+- Analytics dashboard.
+
+💳 Payment Integration
+
+- Razorpay payment gateway integration.
+- Secure payment processing.
+- Payment status management.
+
+☁️ Additional Features
+
+- Cloudinary integration for image management.
+- Responsive user interface.
+- RESTful API architecture.
+- MongoDB database integration.
+- Protected routes and role-based authorization.
 
 ---
 
-## 🚀 Quick Start / Local Development Guide
+🛠️ Tech Stack
 
-The workspace is configured beautifully using a monorepo-friendly setup with `concurrently`, enabling you to start everything from the very root folder.
+Technology| Purpose
+React.js| Frontend Development
+Redux Toolkit| State Management
+JavaScript| Application Logic
+HTML5 & CSS3| UI Structure and Styling
+Node.js| Backend Runtime
+Express.js| Backend Framework
+MongoDB| Database
+Mongoose| Database Modeling
+JWT| Authentication
+Bcrypt.js| Password Hashing
+Cloudinary| Image Management
+Razorpay| Payment Integration
+Git & GitHub| Version Control
 
-### 1️⃣ Dependencies & Environments
-Make sure you have MongoDB running locally, or map it to a remote database string.
+---
 
-Inside the `backend/` folder, ensure your `.env` looks like this:
-```env
+📂 Project Structure
+
+ShopNest/
+│
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── utils/
+│   └── server.js
+│
+├── frontend/
+│   ├── public/
+│   └── src/
+│       ├── admin/
+│       ├── components/
+│       ├── context/
+│       ├── pages/
+│       ├── redux/
+│       └── styles/
+│
+├── README.md
+├── package.json
+└── .gitignore
+
+---
+
+⚙️ Installation & Setup
+
+Follow these steps to run the project locally.
+
+1. Clone the Repository
+
+git clone https://github.com/krishna-ace/shopnest-ecom-MERN.git
+
+2. Navigate to Project Directory
+
+cd shopnest-ecom-MERN
+
+3. Install Dependencies
+
+npm run build
+
+4. Configure Environment Variables
+
+Create a ".env" file inside the "backend" directory.
+
 PORT=5000
 NODE_ENV=development
-MONGO_URI=mongodb://127.0.0.1:27017/shopnest
-JWT_SECRET=super_secret_key
-RAZORPAY_KEY_ID=your_key_id
-RAZORPAY_KEY_SECRET=your_key_secret
-```
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
 
-From the **root folder** `shopnest/`, trigger a full install across environments:
-```bash
-npm run build
-```
+RAZORPAY_KEY_ID=your_razorpay_key
+RAZORPAY_KEY_SECRET=your_razorpay_secret
 
-### 2️⃣ Populate the Database (Seeding)
-Test the platform rapidly featuring beautiful dummy products (Unsplash) and automatic `Admin` role provisioning:
-```bash
-npm run seed
-```
-> **Seed Admin Access:** Email: `admin@shopnest.com` | Password: `password123`
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
 
-### 3️⃣ Run Servers Start
-Run this single command at the root to bind the Backend (Port 5000) and Frontend (Port 3000) natively:
-```bash
+Replace the placeholder values with your actual credentials.
+
+5. Start the Application
+
 npm run dev
-```
+
+Frontend: "http://localhost:3000"
+
+Backend: "http://localhost:5000"
 
 ---
 
-## ☁️ 1-Click Deployment (Render Free-Tier Optimized)
+🔑 Authentication & Security
 
-The server codebase features a seamless fallback mechanic leveraging Node `process.env.NODE_ENV === "production"`. When deployed to Render as a singular instance, the Express backend hosts and correctly resolves static routes to `/frontend/build` rendering the whole platform completely free on 1 Node server.
-
-1. Publish this repo onto **GitHub**.
-2. Go to [Render Dashboard](https://dashboard.render.com).
-3. Connect Repo -> Create a **Web Service**.
-4. Configure Build Command:
-   `npm run render-build` 
-   *(This cleanly installs API + UI node_modules then generates `react-scripts build`)*
-5. Configure Start Command:
-   `npm start`
-6. Open **Advanced > Environment Variables** and map your `.env` fields heavily defining `NODE_ENV = production`.
-7. Hit **Deploy**. The robust path resolving inside `/backend/server.js` hosts it fluidly!
+- JWT-based user authentication.
+- Password hashing using Bcrypt.js.
+- Role-based access control for administrators.
+- Protected backend API routes.
+- Secure environment variable configuration.
 
 ---
 
-## 📄 Postman Documentations
-This repository includes a fully-scaffolded API testing toolkit: **`ShopNest_Postman_Collection.json`**. 
-Simply Import this file directly into the local Postman IDE. It features variables like `{{token}}` properly mapped to effortlessly check protected admin/user/order payloads. Happy coding!
+📸 Screenshots
+
+Add your project screenshots here:
+
+- Home Page
+- Product Listing
+- Product Details
+- Login & Registration
+- Shopping Cart
+- Admin Dashboard
+- About Page
+
+---
+
+🎯 Project Objectives
+
+The main objective of ShopNest is to develop a scalable and practical e-commerce application while implementing real-world full-stack development concepts, including REST APIs, database management, authentication, authorization, state management, and third-party service integration.
+
+---
+
+👨‍💻 Author
+
+Koushalendra
+
+MCA Student | Full Stack Developer
+
+- GitHub: "krishna-ace" (https://github.com/krishna-ace)
+- LinkedIn: "Koushalendra" (https://linkedin.com/in/koushalendra)
+
+---
+
+📄 License
+
+This project is intended for educational and portfolio purposes.
+
+---
+
+⭐ If you find this project interesting, consider giving it a star on GitHub!
+
+Built with ❤️ by Koushalendra
